@@ -12,6 +12,7 @@ The site is plain HTML and CSS with no build step, so it can be served by GitHub
 | `assets/css/style.css` | Styles (brand colours are defined at the top) |
 | `assets/img/` | Logo, favicon, sharing banner, and workshop photos |
 | `.nojekyll` | Tells GitHub Pages to serve the files without processing them |
+| `CNAME` | The custom domain GitHub Pages serves the site on |
 
 ## Preview locally
 
@@ -43,8 +44,6 @@ Each editable block in `index.html` is marked with an HTML comment in capital le
 
 **Add a course semester.** Copy one card in `COURSE OFFERINGS` and update the links. Add the new playlist to the Lectures card in the Resources section.
 
-**Numbers strip.** The four numbers under the hero (workshops held, talks, communities, course offerings) are typed by hand in the `NUMBERS` block. Update them when you add a workshop or course.
-
 **Blog post.** The Resources section contains a commented-out card for the SIGARCH blog post. Uncomment it and fill in the URL once the post is published.
 
-**Link previews.** After the final domain is known, uncomment the `og:image` line in the `<head>` and set it to the full URL of `assets/img/arch4health-banner.png`.
+**Domain.** The site is served at <https://arch4health.com>. The `CNAME` file tells GitHub Pages which domain to use, and the `og:url`, `og:image`, and `canonical` lines in the `<head>` of `index.html` contain the same domain. Update all of them if the domain ever changes.
