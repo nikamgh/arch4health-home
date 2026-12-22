@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arch4Health: Architecture for Health Initiative</title>
+  <meta name="description" content="Arch4Health is an initiative of workshops and courses exploring key computational challenges in health-related applications and the vital role of computer architecture in overcoming them.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Arch4Health: Architecture for Health Initiative">
+  <meta property="og:description" content="Workshops, courses, and resources at the intersection of computer architecture, computing systems, life sciences, and medicine.">
+  <!-- Once the final domain is known, add an absolute preview image for link sharing, e.g.:
+  <meta property="og:image" content="https://YOUR-DOMAIN/assets/img/arch4health-banner.png"> -->
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Arch4Health home">
+        <img src="assets/img/logo.png" alt="" width="410" height="302">
+        <span>Arch4Health</span>
+      </a>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#workshops">Workshops</a>
+        <a href="#courses">Courses</a>
+        <a href="#resources">Resources</a>
+        <a href="#people">People</a>
+        <a href="#get-involved">Get involved</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">The Architecture for Health Initiative</p>
+          <h1 class="lockup">
+            <img src="assets/img/logo.png" alt="" width="410" height="302">
+            <span>Arch4Health</span>
+          </h1>
+          <p class="tagline">Exploring key computational challenges in health-related applications and the vital role of computer architecture in overcoming them</p>
+          <p class="lede">A series of workshops and courses that brings together computer architects, computing system designers, and health and life sciences researchers, across academia and industry.</p>
+          <div class="btn-row">
+            <a class="btn" href="#workshops">Explore the workshops</a>
+            <a class="btn ghost" href="https://arxiv.org/abs/2606.22685" target="_blank" rel="noopener">Read the vision paper</a>
+          </div>
+        </div>
+
+        <!-- NEXT WORKSHOP CARD: update this block when a new workshop is announced. -->
+        <aside class="next-card" aria-labelledby="next-title">
+          <span class="badge">Next workshop</span>
+          <h2 id="next-title">Fifth Workshop on Architecture for Health</h2>
+          <ul class="facts">
+            <li><strong>Wednesday, June 2, 2027</strong> (half-day)</li>
+            <li>At <a href="https://www.ipdps.org/" target="_blank" rel="noopener">IPDPS 2027</a> in Seattle, USA</li>
+          </ul>
+          <!-- data-until: this block hides itself automatically after the given time (the deadline, in UTC). -->
+          <p class="deadline" data-until="2027-01-29T12:00:00Z">
+            <strong>Call for talks is open.</strong> Extended abstracts (up to two pages) are due
+            <strong>January 28, 2027, 23:59 AoE</strong>.
+          </p>
+          <div class="btn-row">
+            <a class="btn small" data-until="2027-01-29T12:00:00Z" href="https://ssl.linklings.net/conferences/ipdps/?id=Arch4HealthWorkshopFullSubmission&amp;page=Submit&amp;site=ipdps2027" target="_blank" rel="noopener">Submit an abstract</a>
+            <a class="btn small ghost" href="https://events.safari.ethz.ch/ipdps27-arch4health/" target="_blank" rel="noopener">Workshop website</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ NUMBERS (edit as the initiative grows) ============ -->
+    <section class="stats" aria-label="Arch4Health in numbers">
+      <div class="wrap">
+        <ul>
+          <li><span class="num">5</span><span class="label">workshops held since October 2025</span></li>
+          <li><span class="num">45</span><span class="label">invited and contributed talks</span></li>
+          <li><span class="num">5</span><span class="label">conference communities: MICRO, HPCA, ICS, SOSP, IPDPS</span></li>
+          <li><span class="num">2</span><span class="label">offerings of our project-based course at ETH Zurich</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Why architecture for health?</h2>
+          <p>What role can computer architects play in shaping the future of healthcare, life sciences, and medicine? Arch4Health engages the research community in exploring this question together.</p>
+        </div>
+
+        <div class="grid cols-3">
+          <article class="card">
+            <p class="kicker">The promise</p>
+            <h3>Biological data can transform healthcare</h3>
+            <p>Advances in genome and protein sequencing, medical imaging, and wearable sensing generate biological data at high throughput and rapidly falling cost. Analyzing this data enables time-critical diagnosis of infections, cancer therapy tailored to a patient's own tumor, cancer detection before symptoms appear, early detection of new pathogens, and faster drug discovery.</p>
+          </article>
+          <article class="card">
+            <p class="kicker">The barrier</p>
+            <h3>Computing is the bottleneck</h3>
+            <p>Each of these capabilities has been demonstrated in individual cases, but none is available across the population: not to every patient in every intensive care unit, and not to every region where continuous monitoring could stop the next pandemic early. The barrier is the lack of efficient computing systems for analyzing this data.</p>
+          </article>
+          <article class="card">
+            <p class="kicker">The opportunity</p>
+            <h3>New systems, designed for the data</h3>
+            <p>Conventional systems analyze biological data with large overheads in time, energy, and cost, and make it hard to keep highly sensitive medical data private. Simply scaling them up is not sustainable. We need new computing systems that enable high-performance, energy-efficient, low-cost, private, and secure analysis of biological data.</p>
+          </article>
+        </div>
+
+        <div class="goals">
+          <div>
+            <h3>Our goals</h3>
+            <p>Introduced in October 2025, Arch4Health fosters close collaboration among the computer architecture, computing systems, and health and life sciences communities.</p>
+            <a class="btn small on-dark" href="https://arxiv.org/abs/2606.22685" target="_blank" rel="noopener">Arch4Health vision paper</a>
+          </div>
+          <ol>
+            <li><span>Identify and analyze key computational challenges in current and future health- and life science-related applications.</span></li>
+            <li><span>Explore how computer architects and computing system designers can advance healthcare by addressing these challenges, ideally together with life sciences and medical professionals and researchers.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORKSHOPS ============ -->
+    <section class="section alt" id="workshops">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Workshops</h2>
+          <p>Our workshops feature invited talks from researchers with diverse backgrounds and contributed talks on new ideas and ongoing research. Each workshop website has the full program, speakers, and slides, and most workshops are livestreamed on YouTube.</p>
+        </div>
+
+        <!-- UPCOMING WORKSHOP: when it has taken place, move it into the list below as a new <li class="event">. -->
+        <article class="featured">
+          <div>
+            <span class="badge">Upcoming</span>
+            <h3>Fifth Workshop on Architecture for Health</h3>
+            <p class="meta">At <a href="https://www.ipdps.org/" target="_blank" rel="noopener">IPDPS 2027</a>, Seattle, USA</p>
+            <p>We invite the computer architecture, parallel and distributed computing, and health and life sciences communities to submit and present their ongoing work. We particularly welcome talks that (1) bring new insights into the computational characteristics and challenges of existing and emerging health-related applications, or (2) propose novel algorithms, architectures, and computing systems for addressing these challenges.</p>
+            <div class="btn-row">
+              <a class="btn small" data-until="2027-01-29T12:00:00Z" href="https://ssl.linklings.net/conferences/ipdps/?id=Arch4HealthWorkshopFullSubmission&amp;page=Submit&amp;site=ipdps2027" target="_blank" rel="noopener">Submit an abstract</a>
+              <a class="btn small ghost" href="https://events.safari.ethz.ch/ipdps27-arch4health/" target="_blank" rel="noopener">Workshop website</a>
+            </div>
+          </div>
+          <dl>
+            <div>
+              <dt>Date</dt>
+              <dd>Wednesday, June 2, 2027 (half-day)</dd>
+            </div>
+            <div data-until="2027-01-29T12:00:00Z">
+              <dt>Abstract deadline</dt>
+              <dd>January 28, 2027, 23:59 AoE</dd>
+            </div>
+            <div>
+              <dt>Notification</dt>
+              <dd>February 28, 2027</dd>
+            </div>
+            <div>
+              <dt>Format</dt>
+              <dd>Extended abstract, up to two pages</dd>
+            </div>
+          </dl>
+        </article>
+
+        <h3 class="subhead">Past workshops</h3>
+
+        <!-- PAST WORKSHOPS, newest first. To add one, copy a whole <li class="event"> ... </li> block. -->
+        <ol class="events" reversed>
+          <li class="event">
+            <div class="event-date"><span class="mon">Nov</span><span class="day">1</span><span class="yr">2026</span></div>
+            <div>
+              <h3>Fourth Workshop on Architecture for Health</h3>
+              <p class="meta"><a href="https://www.microarch.org/micro59/" target="_blank" rel="noopener">MICRO 2026</a> · Athens, Greece · Half-day · 7 talks</p>
+              <p class="topics">Accelerating single-cell analysis, benchmarking agent-based simulations for architecture research, on-device neural network inference for medical wearables, analog in-memory computing for genomics, and multi-agent AI systems for medical diagnosis.</p>
+              <div class="btn-row">
+                <a class="btn small ghost" href="https://events.safari.ethz.ch/micro26-arch4health/" target="_blank" rel="noopener">Program and speakers</a>
+                <a class="btn small ghost" href="https://www.youtube.com/live/L7hRn1h81bM" target="_blank" rel="noopener">Watch the recording</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="event">
+            <div class="event-date"><span class="mon">Sep</span><span class="day">29</span><span class="yr">2026</span></div>
+            <div>
+              <h3>First Workshop on Systems for Health (Sys4Health)</h3>
+              <p class="meta"><a href="https://sigops.org/s/conferences/sosp/2026/" target="_blank" rel="noopener">SOSP 2026</a> · Prague, Czechia · Half-day · 6 talks</p>
+              <p class="topics">Our sister workshop for the broader computing systems community, on the role of system software, storage systems, and hardware-software co-design. Topics included DNA-based storage systems and their system-level abstractions, trustworthy computing systems for human augmentation, single-cell analysis, storage-centric computing for genomics and metagenomics, and graph-based representations of genomic data at biobank scale.</p>
+              <div class="btn-row">
+                <a class="btn small ghost" href="https://events.safari.ethz.ch/sosp26-sys4health/" target="_blank" rel="noopener">Program and speakers</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="event">
+            <div class="event-date"><span class="mon">Jul</span><span class="day">6</span><span class="yr">2026</span></div>
+            <div>
+              <h3>Third Workshop on Architecture for Health</h3>
+              <p class="meta"><a href="https://dipsa-qub.github.io/ICS2026-webpage/" target="_blank" rel="noopener">ICS 2026</a> · Belfast, United Kingdom · Full-day · 12 talks</p>
+              <p class="topics">Live nanopore sequence analysis, hardware accelerators for sequence alignment, algorithm-architecture co-design for emerging omics applications and graph-based genome analysis, and computing systems for chronic disease management.</p>
+              <div class="btn-row">
+                <a class="btn small ghost" href="https://events.safari.ethz.ch/ics26-arch4health/" target="_blank" rel="noopener">Program and speakers</a>
+                <a class="btn small ghost" href="https://www.youtube.com/watch?v=0ewCWTPIv4I" target="_blank" rel="noopener">Watch the recording</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="event">
+            <div class="event-date"><span class="mon">Jan</span><span class="day">31</span><span class="yr">2026</span></div>
+            <div>
+              <h3>Second Workshop on Architecture for Health</h3>
+              <p class="meta"><a href="https://2026.hpca-conf.org/" target="_blank" rel="noopener">HPCA 2026</a> · Sydney, Australia · Full-day · 10 talks</p>
+              <p class="topics">Indexing and querying petabyte-scale biological datasets, analysis of the raw electrical signals generated by nanopore sequencing devices, genome analysis at extreme scale, and compiler and architecture co-design for computational biology.</p>
+              <div class="btn-row">
+                <a class="btn small ghost" href="https://events.safari.ethz.ch/hpca26-arch4health/" target="_blank" rel="noopener">Program and speakers</a>
+                <a class="btn small ghost" href="https://www.youtube.com/watch?v=hSRSZCjnKVo" target="_blank" rel="noopener">Watch the recording</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="event">
+            <div class="event-date"><span class="mon">Oct</span><span class="day">18</span><span class="yr">2025</span></div>
+            <div>
+              <h3>First Workshop on Architecture for Health</h3>
+              <p class="meta"><a href="https://www.microarch.org/micro58/" target="_blank" rel="noopener">MICRO 2025</a> · Seoul, South Korea · Half-day · 10 talks</p>
+              <p class="topics">Brain-computer interfaces, medical wearables, genomics, metagenomics, proteomics, and agent-based simulations, with speakers working across the computing stack: from new algorithms for real-time genome analysis to memory- and storage-centric architectures.</p>
+              <div class="btn-row">
+                <a class="btn small ghost" href="https://events.safari.ethz.ch/micro25-arch4health/" target="_blank" rel="noopener">Program and speakers</a>
+                <a class="btn small ghost" href="https://www.youtube.com/live/lTc_gQzFNJI" target="_blank" rel="noopener">Watch the recording</a>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+        <div class="grid cols-2 photos">
+          <figure>
+            <img src="assets/img/workshop-micro25-seoul.jpg" alt="A full room of attendees watching a talk at the first Arch4Health workshop, with the Seoul skyline visible through the windows." width="1400" height="1119" loading="lazy">
+            <figcaption>The first Arch4Health workshop at MICRO 2025 in Seoul.</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/img/workshop-hpca26-sydney.jpg" alt="A speaker presenting slides to attendees at the second Arch4Health workshop in Sydney." width="1400" height="889" loading="lazy">
+            <figcaption>The second Arch4Health workshop at HPCA 2026 in Sydney.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COURSES ============ -->
+    <section class="section" id="courses">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Courses</h2>
+          <p>We engage students in research at this interdisciplinary intersection early in their studies.</p>
+        </div>
+
+        <div class="course">
+          <div>
+            <h3 class="course-title">Architectures &amp; Algorithms for Health &amp; Life Sciences</h3>
+            <p class="meta">ETH Zurich · Project-based undergraduate course (227-0085-78L)</p>
+            <p>The course combines two parts: hands-on research projects on algorithms, software, and hardware designs for health and life sciences applications, where each student works closely with a research mentor; and optional lectures, which are freely available to everyone on YouTube.</p>
+            <p>No prior knowledge of bioinformatics or genome analysis is needed. Lectures cover genomic workflows, storage-centric system designs for genomics and metagenomics, and fast, efficient, and low-cost computing systems for health and life sciences.</p>
+          </div>
+
+          <!-- COURSE OFFERINGS, newest first. Copy a card to add a new semester. -->
+          <div class="offerings">
+            <div class="card">
+              <h4>Fall 2026</h4>
+              <p>Projects, schedule, slides, and learning materials.</p>
+              <div class="btn-row">
+                <a class="btn small ghost" href="https://safari.ethz.ch/projects_and_seminars/fall2026/doku.php?id=arch_and_alg_for_health" target="_blank" rel="noopener">Course page</a>
+                <a class="btn small ghost" href="https://www.youtube.com/playlist?list=PLC8CSsLhOGM8" target="_blank" rel="noopener">Lecture videos</a>
+              </div>
+            </div>
+            <div class="card">
+              <h4>Spring 2026</h4>
+              <p>The first offering of the course.</p>
+              <div class="btn-row">
+                <a class="btn small ghost" href="https://safari.ethz.ch/projects_and_seminars/spring2026/doku.php?id=arch_and_alg_for_health" target="_blank" rel="noopener">Course page</a>
+                <a class="btn small ghost" href="https://www.youtube.com/playlist?list=PL5Q2soXY2Zi99HxZ9oq2DJ7-cx2wY1jkl" target="_blank" rel="noopener">Lecture videos</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESOURCES ============ -->
+    <section class="section alt" id="resources">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Resources</h2>
+          <p>Everything in one place: our vision paper, workshop recordings, and lecture videos, all freely available.</p>
+        </div>
+
+        <div class="grid cols-3">
+          <article class="card resource">
+            <p class="kicker">Paper</p>
+            <h3>Arch4Health vision paper</h3>
+            <p>The motivation, vision, and goals of the initiative, related topics, and future outlook. Invited short paper in the ICS 2026 workshop proceedings.</p>
+            <ul class="link-list">
+              <li><a href="https://arxiv.org/abs/2606.22685" target="_blank" rel="noopener">Read on arXiv</a></li>
+              <li><a href="https://arxiv.org/pdf/2606.22685" target="_blank" rel="noopener">Download the PDF</a></li>
+            </ul>
+          </article>
+
+          <article class="card resource">
+            <p class="kicker">Videos</p>
+            <h3>Workshop recordings</h3>
+            <p>Full recordings of the workshop livestreams on YouTube.</p>
+            <ul class="link-list">
+              <li><a href="https://www.youtube.com/live/L7hRn1h81bM" target="_blank" rel="noopener">Arch4Health at MICRO 2026</a></li>
+              <li><a href="https://www.youtube.com/watch?v=0ewCWTPIv4I" target="_blank" rel="noopener">Arch4Health at ICS 2026</a></li>
+              <li><a href="https://www.youtube.com/watch?v=hSRSZCjnKVo" target="_blank" rel="noopener">Arch4Health at HPCA 2026</a></li>
+              <li><a href="https://www.youtube.com/live/lTc_gQzFNJI" target="_blank" rel="noopener">Arch4Health at MICRO 2025</a></li>
+            </ul>
+          </article>
+
+          <article class="card resource">
+            <p class="kicker">Lectures</p>
+            <h3>Course lectures and materials</h3>
+            <p>Lecture videos, slides, and reading lists from our ETH Zurich course.</p>
+            <ul class="link-list">
+              <li><a href="https://www.youtube.com/playlist?list=PLC8CSsLhOGM8" target="_blank" rel="noopener">Fall 2026 lecture playlist</a></li>
+              <li><a href="https://www.youtube.com/playlist?list=PL5Q2soXY2Zi99HxZ9oq2DJ7-cx2wY1jkl" target="_blank" rel="noopener">Spring 2026 lecture playlist</a></li>
+              <li><a href="https://safari.ethz.ch/projects_and_seminars/fall2026/doku.php?id=arch_and_alg_for_health" target="_blank" rel="noopener">Slides and learning materials</a></li>
+            </ul>
+          </article>
+
+          <!-- BLOG POST: once the SIGARCH blog post is published, uncomment this card and fill in its URL.
+          <article class="card resource">
+            <p class="kicker">Blog</p>
+            <h3>Experiences from the past year and thoughts looking forward</h3>
+            <p>Our post on the ACM SIGARCH blog about the first year of Arch4Health and the opportunities ahead.</p>
+            <ul class="link-list">
+              <li><a href="BLOG-POST-URL" target="_blank" rel="noopener">Read the blog post</a></li>
+            </ul>
+          </article>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PEOPLE ============ -->
+    <section class="section" id="people">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>People</h2>
+          <p>Arch4Health is organized by members of the SAFARI Research Group at ETH Zurich, together with the many speakers and participants who make each workshop possible.</p>
+        </div>
+
+        <div class="grid people">
+          <article class="card person">
+            <div class="avatar" aria-hidden="true">NM</div>
+            <h3><a href="https://nikamgh.github.io/" target="_blank" rel="noopener">Nika Mansouri Ghiasi</a></h3>
+            <p class="role">Senior Researcher, ETH Zurich</p>
+            <p class="bio">Works across the computing stack on high-performance, energy-efficient, low-cost, secure, and privacy-preserving systems for healthcare and the life sciences.</p>
+          </article>
+          <article class="card person">
+            <div class="avatar" aria-hidden="true">KK</div>
+            <h3>Konstantina Koliogeorgi</h3>
+            <p class="role">Postdoctoral Researcher, ETH Zurich</p>
+            <p class="bio">Works on hardware-software co-design, heterogeneous computing, and hardware acceleration, mainly for genome analysis applications.</p>
+          </article>
+          <article class="card person">
+            <div class="avatar" aria-hidden="true">ET</div>
+            <h3>Eirini Tzermpou</h3>
+            <p class="role">Graduate Researcher, ETH Zurich</p>
+            <p class="bio">Works at the intersection of computer architecture, bioinformatics, and biomedicine, designing co-designed systems that accelerate bio-analysis workflows.</p>
+          </article>
+          <article class="card person">
+            <div class="avatar" aria-hidden="true">OM</div>
+            <h3><a href="https://people.inf.ethz.ch/omutlu/" target="_blank" rel="noopener">Onur Mutlu</a></h3>
+            <p class="role">Professor, ETH Zurich and NYU</p>
+            <p class="bio">Works on computer architecture, computing systems, memory and storage, hardware security, and bioinformatics, with a focus on energy-efficient, high-performance, and robust systems.</p>
+          </article>
+        </div>
+
+        <p class="affil">The initiative is hosted by the <a href="https://safari.ethz.ch/" target="_blank" rel="noopener">SAFARI Research Group</a> at ETH Zurich.</p>
+      </div>
+    </section>
+
+    <!-- ============ GET INVOLVED ============ -->
+    <section class="section cta" id="get-involved">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Get involved</h2>
+          <p>Arch4Health is an open and inclusive initiative. We welcome contributions, ideas, and collaborations from computer architecture, computing systems, life sciences, and medicine, in both academia and industry.</p>
+        </div>
+
+        <div class="grid cols-3">
+          <article class="card">
+            <h3>Present your work</h3>
+            <p>Submit a short extended abstract to an upcoming workshop. We welcome both new insights into health-related workloads and new algorithms, architectures, and systems.</p>
+            <a class="btn small on-dark" href="https://events.safari.ethz.ch/ipdps27-arch4health/" target="_blank" rel="noopener">Next call for talks</a>
+          </article>
+          <article class="card">
+            <h3>Join or watch</h3>
+            <p>Attend a workshop in person at a major architecture or systems conference, or follow the livestream and catch up with the recordings afterwards.</p>
+            <a class="btn small ghost on-dark" href="#resources">Recordings and lectures</a>
+          </article>
+          <article class="card">
+            <h3>Collaborate with us</h3>
+            <p>Are you a biomedical researcher, clinician, or system designer with a problem, a dataset, or an idea? We would love to hear from you.</p>
+            <a class="btn small ghost on-dark" href="mailto:nika.mansourighiasi@safari.ethz.ch">Contact the organizers</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Arch4Health: the Architecture for Health Initiative</p>
+      <p><a href="https://safari.ethz.ch/" target="_blank" rel="noopener">SAFARI Research Group</a>, ETH Zurich</p>
+    </div>
+  </footer>
+
+  <script>
+    // Hide time-limited content (for example, an open call for talks) once its date has passed.
+    document.querySelectorAll('[data-until]').forEach(function (el) {
+      var until = Date.parse(el.getAttribute('data-until'));
+      if (!isNaN(until) && Date.now() > until) el.hidden = true;
+    });
+  </script>
+</body>
+</html>
