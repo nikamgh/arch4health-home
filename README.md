@@ -46,4 +46,4 @@ Each editable block in `index.html` is marked with an HTML comment in capital le
 
 **Blog post.** The Resources section contains a commented-out card for the SIGARCH blog post. Uncomment it and fill in the URL once the post is published.
 
-**Domain.** The site is served at <https://arch4health.com>. The `CNAME` file tells GitHub Pages which domain to use, and the `og:url`, `og:image`, and `canonical` lines in the `<head>` of `index.html` contain the same domain. Update all of them if the domain ever changes.
+**Domain.** The site is served at <https://www.arch4health.com>. The `CNAME` file tells GitHub Pages which domain to use, and the `og:url`, `og:image`, and `canonical` lines in the `<head>` of `index.html` contain the same domain. Update all of them if the domain ever changes.
